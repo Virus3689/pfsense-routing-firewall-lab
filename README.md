@@ -44,7 +44,7 @@ In Wireshark, I used the display filter `tcp.port == 4444`. The capture showed t
 
 ## Screenshots and evidence
 
-Add selected screenshots here after checking that they show only lab information and do not reveal personal details. A filtered Wireshark screenshot is usually clearer than publishing an unreviewed full capture file.
+![Wireshark capture showing the successful TCP connection on port 4444](wireshark-port-4444.png)
 
 ## Tools
 
